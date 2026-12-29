@@ -1,9 +1,9 @@
-# Luna — Anti-Nuke & Security Bot
+# Yuna — Anti-Nuke & Security Bot
 
 > Powerful Discord security bot developed by **CodeZ devs & Void**
 
-**Website:** https://razebot.site  
-**Support:** https://discord.gg/codez  
+**Website:** https://jamil.wisp.uno  
+**Support:** https://discord.gg/feNzA3mryQ
 **License:** MIT
 
 ---
