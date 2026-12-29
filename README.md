@@ -1,6 +1,6 @@
 # Yuna — Anti-Nuke & Security Bot
 
-> Powerful Discord security bot developed by **CodeZ devs & Void**
+> Powerful Discord security bot developed by **Jamil**
 
 **Website:** https://jamil.wisp.uno  
 **Support:** https://discord.gg/feNzA3mryQ
@@ -10,7 +10,7 @@
 
 ## Overview
 
-Luna is a fast, configurable anti-nuke and moderation bot designed to protect Discord servers from nukes, mass actions, and unauthorized changes. It uses an in-memory cache system for near-instant detection and response, backed by MongoDB for persistence and SQLite for local storage.
+Yuna is a fast, configurable anti-nuke and moderation bot designed to protect Discord servers from nukes, mass actions, and unauthorized changes. It uses an in-memory cache system for near-instant detection and response, backed by MongoDB for persistence and SQLite for local storage.
 
 ---
 
@@ -261,6 +261,6 @@ MIT License — see [LICENSE](./LICENSE) for details.
 
 ## Credits
 
-**Developed by CodeZ devs & Void**  
-Website: https://razebot.site  
-Discord: https://discord.gg/codez
+Discord security bot developed by Jamil
+Website: https://jamil.wisp.uno  
+Support: https://discord.gg/feNzA3mryQ
